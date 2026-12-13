@@ -1,0 +1,13 @@
+
+{
+  "name": "college-attendance",
+  "version": "1.0.0",
+  "description": "College Attendance Project",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-junit": "^17.0.0"
+  }
+}
